@@ -11,7 +11,7 @@ Regras do dono: não gastar dinheiro e não infringir regras de nenhum serviço.
 - Seções: Quem somos → Trabalhos (galeria em colunas, foto inteira sem corte, preço em selo, toque abre ficha com fotos e detalhes) → Detalhes (faixa escura com recortes) → Processo (4 passos) → O que fazemos → rodapé com WhatsApp/Instagram/TikTok.
 - É PORTFÓLIO, não página de vendas: mostra preços, mas sem "compre", "faça seu orçamento" ou botões de contato chamativos.
 - Identidade: fundo branco (como o cartão de visita), laranja #e8692a, roxo #3a2c74 / #2a1f5c, listras diagonais laranja/roxo.
-- Preços: Árvore Real R$199, Presépio Nobre R$199, Tampa Imperial R$179, Papai Noel R$79, Suporte com laços R$120 (sem atacado), Espiral a partir de R$34 (2 cores R$42), Suporte de celular a partir de R$32 (3 cores R$39), Chaveiro Jesus R$27, Cubo infinito R$25.
+- Preços: Árvore Real R$150, Presépio Nobre R$150, Tampa Imperial R$130, Papai Noel R$80, Suporte com laços R$120 (sem atacado), Espiral a partir de R$30 (2 cores R$42), Suporte de celular a partir de R$30 (3 cores R$39), Chaveiro Jesus R$15, Cubo infinito R$25.
 
 ## App Prospecta 3D (`prospecta3d/`)
 - `prospecta3d/index.html`: app de prospecção (HTML/JS, dados no localStorage). Mesmo visual do site, com tema claro/escuro.
